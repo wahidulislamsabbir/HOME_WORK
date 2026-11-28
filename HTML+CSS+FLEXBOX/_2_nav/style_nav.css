@@ -1,6 +1,7 @@
 * {
     margin: 0px;
     padding: 0px;
+    box-sizing: border-box;
 }
 #navi{
     
@@ -18,14 +19,15 @@
     width: 100%;
     background-color: blue;
 }
-#navi li {
+/* #navi li {
     display: flex;
     padding: 0px 20px;
     align-items: center;
   
-}
+} */
 
 .nav_logo {
+    margin-left: 30px;
     flex-shrink: 0;
     height: 55px;
     width: 55px;
@@ -33,13 +35,19 @@
     /* margin-left: -250px; */
    
 }
+#navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
-ul{
+#nav_ul ul{
     display: flex;
     /* justify-content: center; */
   
     align-items: center;
-    justify-content: space-between;
+    /* justify-content: space-between; */
+   
     gap: 20px;
   
 }
