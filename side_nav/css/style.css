@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#container {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+}
+#sidenav {
+    padding: 20px;
+    height: 100%;
+    width: 10%;
+    background-color: aquamarine;
+}
+ul li{
+    list-style-type: none;
+}
+ul li a{
+    text-decoration: none;
+}
+#content {
+    height: 100%;
+    width: 90%;
+    background-color: rgb(141, 141, 250);
+}
+iframe{
+    height: 100vh;
+    width: 100%;
+
+}
