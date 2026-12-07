@@ -1,0 +1,36 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+nav{
+   display: block;
+    height:10vh;
+    width: 100%;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+}
+.list{
+    justify-content: space-evenly;
+    display: flex;
+    padding: 50px;
+    
+}
+.list ul{
+    margin-left: 25px;
+}
+
+.list ul li{
+    list-style-type: none;
+}
+.list ul li a{
+    text-decoration: none;
+}
+.company{
+    margin-left: 20px;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
