@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+.grand{
+  display: flex;
+  padding: 50px 10px 50px 0px;
+  background-color: #0C4E84;
+}
+
+.banner-img{
+    flex: 1;
+}
+.banner-img img{
+    width: 100%;
+    border-radius: 10px;
+} 
+.banner-content{
+    flex: 1;
+    margin-left: 50px;
+}
+.banner-text{
+    text-align: justify;
+}
+.banner-section{
+    display: flex;
+}
+.banner-list h2{
+    font-size: 15px;
+}
+
+
+
+
+/*  */
