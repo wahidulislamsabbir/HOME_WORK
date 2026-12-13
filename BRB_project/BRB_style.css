@@ -52,17 +52,31 @@
 }
 
 .details{
-    background-color: aqua;
+   background-color: #0B151A;
+   color: #EFF7FA;
     margin-right: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 .cards{
     display: grid;
     grid-template-columns: repeat(2,1fr);
     gap: 20px;
 }
+.card-text{
+    text-align: justify;
+
+}
 .services{
     
     background-color: beige;
+}
+.servi-parent{
+    display: grid;
+grid-template-columns: repeat(1, 1fr); 
+   background-color: #068C83;
 }
 
 
