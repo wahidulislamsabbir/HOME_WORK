@@ -31,6 +31,18 @@
     font-size: 15px;
 }
 
+/* card section start */
+.left{
+    background-color: aqua;
+}
+.right{
+    background-color: rgb(65, 172, 53);
+    
+}
+
+
+/* card section end */
+
 
 
 
