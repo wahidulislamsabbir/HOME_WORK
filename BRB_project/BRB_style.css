@@ -7,7 +7,9 @@
 .grand{
   display: flex;
   padding: 50px 10px 50px 0px;
-  background-color: #0C4E84;
+  /* background-color: #0C4E84; */
+  background-color: #0B151A;
+  color: #EFF7FA;
 }
 
 .banner-img{
@@ -31,7 +33,7 @@
     font-size: 15px;
 }
 
-/* card section start */
+/* card section start bootstrap */
 .left{
     background-color: aqua;
 }
@@ -41,7 +43,27 @@
 }
 
 
-/* card section end */
+/* card section end bootstrap */
+
+.card-parent{
+    display: flex;
+    background-color: #0B151A;
+
+}
+
+.details{
+    background-color: aqua;
+    margin-right: 50px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+.services{
+    
+    background-color: beige;
+}
 
 
 
