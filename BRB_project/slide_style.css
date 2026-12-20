@@ -1,0 +1,106 @@
+
+/* Main Background */
+.stats-section {
+    background: linear-gradient(120deg, #07546b, #00a995);
+    padding: 60px 0;
+}
+
+/* Statistic Card */
+.stat-card {
+    text-align: center;
+    padding: 30px 15px;
+    min-height: 215px;
+
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.20);
+    border-radius: 18px;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.stat-card:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.18);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Icon Box */
+.icon-box {
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 17px;
+    color: white;
+    font-size: 25px;
+
+    border: 2px solid rgba(255,255,255,0.4);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Different Icon Colors */
+.icon-blue {
+    background: linear-gradient(135deg, #91a9ff, #4459b8);
+}
+
+.icon-purple {
+    background: linear-gradient(135deg, #b18aff, #7042c5);
+}
+
+.icon-green {
+    background: linear-gradient(135deg, #64e6c3, #159b82);
+}
+
+.icon-pink {
+    background: linear-gradient(135deg, #d28aff, #8042b9);
+}
+
+/* Numbers */
+.stat-card h1 {
+    color: white;
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+/* Description */
+.stat-card p {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+    .stats-section {
+        padding: 30px 0;
+    }
+
+    .stat-card {
+        padding: 25px 8px;
+        min-height: 190px;
+    }
+
+    .stat-card h1 {
+        font-size: 28px;
+    }
+
+    .stat-card p {
+        font-size: 12px;
+    }
+
+    .icon-box {
+        width: 48px;
+        height: 48px;
+        font-size: 21px;
+    }
+}

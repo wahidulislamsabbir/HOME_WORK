@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+.grand{
+  display: flex;
+  padding: 50px 10px 50px 0px;
+  /* background-color: #0C4E84; */
+  background-color: #0B151A;
+  color: #EFF7FA;
+}
+
+.banner-img{
+    flex: 1;
+}
+.banner-img img{
+    width: 100%;
+    border-radius: 10px;
+} 
+.banner-content{
+    flex: 1;
+    margin-left: 50px;
+}
+.banner-text{
+    text-align: justify;
+}
+.banner-section{
+    display: flex;
+}
+.banner-list h2{
+    font-size: 15px;
+}
+
+/* card section start bootstrap */
+.left{
+    background-color: aqua;
+}
+.right{
+    background-color: rgb(65, 172, 53);
+    
+}
+
+
+/* card section end bootstrap */
+
+.card-parent{
+    display: flex;
+    background-color: #0B151A;
+
+}
+
+.details{
+   background-color: #0B151A;
+   color: #EFF7FA;
+    margin-right: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+.card-text{
+    text-align: justify;
+
+}
+.services{
+    
+    background-color: beige;
+}
+.servi-parent{
+    display: grid;
+grid-template-columns: repeat(1, 1fr); 
+   background-color: #068C83;
+}
+/* footer */
+.nav li a{
+    list-style-type: none;
+    color: #EFF7FA;
+}
+/* footer */
+
+
+
+
+/*  */
